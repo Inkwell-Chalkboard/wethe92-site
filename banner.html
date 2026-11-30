@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pre-Order We the 92%</title>
+<title>Order We the 92%</title>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root { --ink:#0E0505; --crimson:#8B1A1A; --gold:#C4922A; --white:#FFFFFF; }
@@ -36,6 +36,9 @@
     .body { margin-left:auto; margin-right:auto; }
     .actions { align-items:center; }
   }
+  .support-note { max-width:300px; font-size:14px; line-height:1.5; color:rgba(255,255,255,.82); margin:2px 0 6px; }
+  .support-note strong { display:block; font-family:'EB Garamond',serif; font-size:20px; font-weight:600; color:var(--gold); }
+  @media (max-width: 760px) { .support-note { text-align:center; } }
 </style>
 </head>
 <body>
@@ -44,12 +47,13 @@
   <div class="inner">
     <div><img id="cover" class="cover" alt="We the 92%: An Anthology of Black Women's Witness, hardcover"></div>
     <div>
-      <p class="eyebrow">Now Available for Pre-Order</p>
+      <p class="eyebrow">Now Available</p>
       <h1>Black women wrote through this. <em>Every word of it.</em></h1>
       <p class="body">Nearly 100 voices. Essays, prayers, open letters, and reflections capturing grief, clarity, exhaustion, faith, resistance, and resolve. Born in the aftermath of the 2024 election, <em>We the 92%</em> is a living archive of civic and spiritual witness.</p>
       <p class="meta">Released in time for the holidays</p>
       <div class="actions">
-        <a class="btn btn-gold" href="https://pci.jotform.com/form/263064767792066" target="_blank" rel="noopener">Pre-Order the Book &middot; $40</a>
+        <a class="btn btn-gold" href="https://pci.jotform.com/form/263064767792066" target="_blank" rel="noopener">Order the Book &middot; $40</a>
+        <p class="support-note"><strong>Support Black Women.</strong> No big publisher. Black women wrote it, edited it and published it.</p>
         <a class="btn btn-ghost" href="https://pci.jotform.com/form/253086657312055" target="_blank" rel="noopener">Shop Merch</a>
       </div>
     </div>
@@ -68,7 +72,7 @@
   document.getElementById('cover').addEventListener('load', fit);
   if (document.fonts) document.fonts.ready.then(fit);
   fit();
-  // Use the same cover image as the full pre-order page, so there is one place to update it.
+  // Use the same cover image as the full order page, so there is one place to update it.
   fetch('preorder.html').then(function (r) { return r.text(); }).then(function (html) {
     var doc = new DOMParser().parseFromString(html, 'text/html');
     var img = doc.querySelector('.book-cover-img');
